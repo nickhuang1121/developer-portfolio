@@ -82,6 +82,9 @@ nav a:hover,.language:hover,.gallery-link:hover,.back:hover,.foot a:hover,.under
 .listing {display:grid;gap:clamp(20px,2.1vw,34px)}
 .games .listing {grid-template-columns:repeat(3,minmax(0,1fr))}
 .card-visual,.application-art,.tool-art,.book-art,.detail-art,.screen-grid figure a {display:block;position:relative;overflow:hidden}
+.game-entry {display:flex;flex-direction:column}
+.game-card {display:block;flex:1}
+.game-entry .platforms {margin-bottom:0}
 .card-visual {aspect-ratio:1.82;background:#23292b}
 .card-visual img,.application-art img,.tool-art img,.detail-art img {width:100%;height:100%;object-fit:cover}
 .card-visual picture,.application-art picture {height:100%}

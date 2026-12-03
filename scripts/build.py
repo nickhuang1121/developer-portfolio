@@ -101,6 +101,9 @@ class Page:
         for i, p in enumerate(games):
             hidden = " hidden" if i else ""
             image = self.art(p,"hero" if p.get("hero") else "feature","hero-art",eager=i==0)
+            gallery_link = ""
+            if p.get("screens"):
+                gallery_link = f'<a class="gallery-link" href="{self.detail(p)}#screens">{icon("images")}{self.loc("實機畫面","Screenshots")}</a>'
             slides.append(f'''<article class="slide" data-id="{p["id"]}"{hidden}>{image}
               <div class="wrap hero-inner"><div class="hero-copy">
               <p class="eyebrow featured">{self.loc("焦點遊戲","Featured game")} <span></span> {self.value(p,"type")}</p>
@@ -108,13 +111,13 @@ class Page:
               <p class="roman">{self.value(p,"subtitle") if "subtitle" in p else ""}</p>
               <p class="hero-summary">{self.value(p,"summary")}</p><div class="hero-actions">
               <a class="primary" href="{self.detail(p)}">{icon("play")}{self.loc("探索遊戲","Explore game")}</a>
-              <a class="gallery-link" href="{self.detail(p)}#screens">{icon("images")}{self.loc("實機畫面","Screenshots")}</a></div></div></div></article>''')
+              {gallery_link}</div></div></div></article>''')
         controls = f'''<div class="slider-controls"><span class="slide-count" aria-live="polite"><b id="current">01</b> / {len(games):02d}</span><button data-step="-1" aria-label="{self.loc("上一款遊戲","Previous game")}">{icon("left")}</button><button data-step="1" aria-label="{self.loc("下一款遊戲","Next game")}">{icon("right")}</button></div>''' if len(games)>1 else ""
         return '<section class="hero" aria-label="'+self.loc("焦點遊戲","Featured games")+'">' + ''.join(slides) + controls + '</section>'
 
     def game_card(self, p):
-        return f'''<a class="game-card" href="{self.detail(p)}"><div class="card-visual">{self.art(p,cls="card-art")}<span class="zoom-mark">{icon("plus")}</span></div>
-        <div class="card-meta">{self.value(p,"type")} <i></i> iOS</div><h3>{self.value(p,"title")}</h3><p>{self.value(p,"summary")}</p></a>'''
+        return f'''<article class="game-entry"><a class="game-card" href="{self.detail(p)}"><div class="card-visual">{self.art(p,cls="card-art")}<span class="zoom-mark">{icon("plus")}</span></div>
+        <div class="card-meta">{self.value(p,"type")}</div><h3>{self.value(p,"title")}</h3><p>{self.value(p,"summary")}</p></a>{self.platforms(p)}</article>'''
 
     def application(self, p):
         return f'''<article class="application"><a class="application-art" href="{self.detail(p)}">{self.art(p)}</a>
