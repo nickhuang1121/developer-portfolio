@@ -1,0 +1,297 @@
+[
+  {
+    "id": "yomiame",
+    "section": "games",
+    "title": {
+      "zh": "黃泉雨",
+      "en": "YOMIAME: Nightfall Samurai"
+    },
+    "short": {
+      "zh": "黃泉雨",
+      "en": "Yomiame"
+    },
+    "subtitle": {
+      "zh": "YOMIAME · NIGHTFALL SAMURAI",
+      "en": "NIGHTFALL SAMURAI · 黃泉雨"
+    },
+    "type": {
+      "zh": "武士動作",
+      "en": "Samurai action"
+    },
+    "summary": {
+      "zh": "在雨夜村落與竹林之間，讀懂對手的動作，以一記招架逆轉交鋒。",
+      "en": "Read your opponent in lantern-lit villages and rain-soaked bamboo groves. One well-timed parry can turn a duel."
+    },
+    "description": {
+      "zh": "輕點出刀、按住防禦，滑動閃避敵人的刀鋒。從雨中的村落走進竹林參道，每一波交鋒之後，都能在生命、傷害與耐力恢復之間選擇下一步。",
+      "en": "Tap to strike, hold to guard and swipe to dodge. Fight your way from a rain-soaked village to a bamboo shrine path, choosing health, damage or stamina recovery between waves."
+    },
+    "feature": "yomiame-feature.webp",
+    "hero": "yomiame-hero.webp",
+    "mobileHero": "yomiame-hero-mobile.webp",
+    "alt": {
+      "zh": "雨夜燈籠下，兩名持刀武士在石板路上對峙",
+      "en": "Two samurai face off on a lantern-lit stone street in the rain"
+    },
+    "heroAlt": {
+      "zh": "雨中的武士站在水墨群山與神社石階前",
+      "en": "A lone samurai stands before a shrine below misty ink-wash mountains"
+    },
+    "screens": [
+      "yomiame-screen-1.webp",
+      "yomiame-screen-2.webp"
+    ],
+    "ios": "https://apps.apple.com/us/app/%E9%BB%83%E6%B3%89%E9%9B%A8/id6836343396",
+    "android": null,
+    "captions": {
+      "zh": [
+        "雨夜交鋒",
+        "竹林燈守"
+      ],
+      "en": [
+        "A duel in the rain",
+        "Lanterns in the bamboo grove"
+      ]
+    }
+  },
+  {
+    "id": "galaxy-heart",
+    "section": "games",
+    "title": {
+      "zh": "銀河之心 Galaxy Heart",
+      "en": "Galaxy Heart"
+    },
+    "short": {
+      "zh": "銀河之心",
+      "en": "Galaxy Heart"
+    },
+    "subtitle": {
+      "zh": "GALAXY HEART",
+      "en": "銀河之心"
+    },
+    "type": {
+      "zh": "星環彈珠解謎",
+      "en": "Orbital marble puzzle"
+    },
+    "summary": {
+      "zh": "瞄準旋轉的星環，讓同色彈珠連成一線，為沉睡的星球重新點亮光芒。",
+      "en": "Aim into a rotating orbit and chain matching marbles to bring darkened planets back to life."
+    },
+    "description": {
+      "zh": "拖曳瞄準，放手發射。三顆以上的同色彈珠即可消除。星環會加速、倒轉或傾斜；觀察軌道的變化，決定要交換下一顆彈珠，還是等待更好的角度。",
+      "en": "Drag to aim and release to shoot. Match at least three marbles of the same colour as rings tilt, speed up and reverse. Swap the next marble or wait for a better angle."
+    },
+    "feature": "galaxy-heart-feature.webp",
+    "smallFeature": "galaxy-heart-feature-small.webp",
+    "alt": {
+      "zh": "紫色星空中，同色彈珠環繞著發光的星球",
+      "en": "A ring of coloured marbles crosses a glowing planet in a violet star field"
+    },
+    "screens": [
+      "galaxy-heart-screen-1.webp",
+      "galaxy-heart-screen-2.webp"
+    ],
+    "ios": "https://apps.apple.com/us/app/%E9%8A%80%E6%B2%B3%E4%B9%8B%E5%BF%83-galaxy-heart/id6838578931",
+    "android": null,
+    "captions": {
+      "zh": [
+        "瞄準星環",
+        "銀河風暴"
+      ],
+      "en": [
+        "Aiming at the ring",
+        "Galactic storm"
+      ]
+    }
+  },
+  {
+    "id": "lightkeeper",
+    "section": "games",
+    "title": {
+      "zh": "光之遺跡",
+      "en": "The Last Lightkeeper"
+    },
+    "short": {
+      "zh": "光之遺跡",
+      "en": "The Last Lightkeeper"
+    },
+    "subtitle": {
+      "zh": "THE LAST LIGHTKEEPER",
+      "en": "光之遺跡"
+    },
+    "type": {
+      "zh": "一筆路徑解謎",
+      "en": "Single-stroke puzzle"
+    },
+    "summary": {
+      "zh": "從光源之核出發，一筆走遍懸浮石板，喚醒沉睡的古老遺跡。",
+      "en": "Trace a single path across floating stone tiles to carry a spark of light through ancient ruins."
+    },
+    "description": {
+      "zh": "每塊可通行的石板只能踏過一次。先在心中走一遍路線，安排石門、護牆與單向傳送門的先後順序，讓最後一步落在復甦聖印。",
+      "en": "Each open tile can be crossed only once. Plan your route through stone gates, walled passages and one-way portals so your final step lands on the seal."
+    },
+    "feature": "lightkeeper-feature.webp",
+    "smallFeature": "lightkeeper-feature-small.webp",
+    "alt": {
+      "zh": "淡紫色懸空石板上，光路連接著發亮的核心",
+      "en": "Glowing light traces a route across pale floating stone platforms"
+    },
+    "screens": [
+      "lightkeeper-screen-1.webp",
+      "lightkeeper-screen-2.webp"
+    ],
+    "ios": "https://apps.apple.com/us/app/%E5%85%89%E4%B9%8B%E9%81%BA%E8%B7%A1/id6838331037",
+    "android": null,
+    "captions": {
+      "zh": [
+        "石門路徑",
+        "終局棋盤"
+      ],
+      "en": [
+        "Stone gate route",
+        "The final board"
+      ]
+    }
+  },
+  {
+    "id": "exam-velocity",
+    "section": "applications",
+    "title": {
+      "zh": "考速傳說",
+      "en": "考速傳說 · Exam Velocity"
+    },
+    "type": {
+      "zh": "教育學習應用",
+      "en": "Learning application"
+    },
+    "summary": {
+      "zh": "把題庫練習變成一場冒險。在跑道上讀題、切換車道，穿越代表答案的門，再回頭檢視自己的作答。",
+      "en": "Turn exam practice into a run. Read the question on the track, switch lanes and pass through the gate that matches your answer."
+    },
+    "description": {
+      "zh": "依考試與試卷挑選練習範圍，也能設定題數與時間進行模擬考試。完成後逐題檢視正解，從學習紀錄找出下次複習的重點。",
+      "en": "Choose an exam and question set, or set a time limit for a mock test. Review each answer afterward and use your practice history to plan the next session."
+    },
+    "feature": "exam-velocity-feature.webp",
+    "alt": {
+      "zh": "藍色飛龍飛過校園賽道，學生朝前方的答案門奔跑",
+      "en": "A blue dragon flies over a campus racecourse as a student runs towards answer gates"
+    },
+    "screens": [
+      "exam-velocity-screen-1.webp",
+      "exam-velocity-screen-2.webp"
+    ],
+    "ios": "https://apps.apple.com/tw/app/%E8%80%83%E9%80%9F%E5%82%B3%E8%AA%AA/id6832570447",
+    "android": null,
+    "captions": {
+      "zh": [
+        "跑酷答題",
+        "題目解析"
+      ],
+      "en": [
+        "Answer gates",
+        "Question review"
+      ]
+    }
+  },
+  {
+    "id": "how-many-text",
+    "section": "tools",
+    "title": {
+      "zh": "DOM 字數 · How Many Text",
+      "en": "DOM 字數 · How Many Text"
+    },
+    "type": {
+      "zh": "Chrome 擴充功能",
+      "en": "Chrome extension"
+    },
+    "summary": {
+      "zh": "在 Chrome 開發者工具選取元素，即時查看子節點的全形、半形與總字數。文字統計全程在本機完成。",
+      "en": "Select an element in Chrome DevTools to see total, full-width and half-width character counts across its children. All counting happens locally."
+    },
+    "feature": "dom-preview.webp",
+    "icon": "dom-icon.webp",
+    "alt": {
+      "zh": "Chrome Elements 面板與 DOM 字數統計結果",
+      "en": "Chrome Elements panel with the extension’s character counts"
+    },
+    "url": "https://chromewebstore.google.com/detail/dom-%E5%AD%97%E6%95%B8-%C2%B7-how-many-text/dhnhokfbeakeefebeapmngalgkiefneb",
+    "action": {
+      "zh": "前往 Chrome 線上應用程式商店",
+      "en": "View in Chrome Web Store"
+    }
+  },
+  {
+    "id": "lollipop-css",
+    "section": "tools",
+    "title": {
+      "zh": "LollipopCSS",
+      "en": "LollipopCSS"
+    },
+    "type": {
+      "zh": "CSS 預處理器",
+      "en": "CSS preprocessor"
+    },
+    "summary": {
+      "zh": "把常用樣式寫成自己的短寫與可重用片段。在 Playground 並排比較原始語法與即時編譯出的標準 CSS。",
+      "en": "Define your own CSS shortcuts and reusable snippets. Compare the source and compiled CSS side by side in the live playground."
+    },
+    "feature": "lollipop-preview.webp",
+    "alt": {
+      "zh": "LollipopCSS Playground 並列顯示輸入與編譯輸出",
+      "en": "The live LollipopCSS playground showing source input beside compiled CSS"
+    },
+    "url": "https://nickhuang1121.github.io/lollipop-css/examples/",
+    "action": {
+      "zh": "開啟線上展示",
+      "en": "Open live demo"
+    }
+  },
+  {
+    "id": "emulator-book",
+    "section": "publications",
+    "title": {
+      "zh": "前端工程師進階軟體開發核心攻略",
+      "en": "前端工程師進階軟體開發核心攻略"
+    },
+    "subtitle": {
+      "zh": "使用 C# 與 JavaScript 從零打造遊戲機模擬器，為你的履歷加分",
+      "en": "使用 C# 與 JavaScript 從零打造遊戲機模擬器，為你的履歷加分"
+    },
+    "type": {
+      "zh": "技術書籍",
+      "en": "Technical book"
+    },
+    "summary": {
+      "zh": "用 C# 與 JavaScript 各自實作一部 CHIP-8 模擬器。從暫存器與指令解碼，到按鍵輸入與畫面繪製，一步步看見程式如何在虛擬機器裡運轉。",
+      "en": "Build a CHIP-8 emulator in C# and JavaScript. Follow a program from registers and instruction decoding to keypad input and pixels on screen. Written in Traditional Chinese."
+    },
+    "publisher": {
+      "zh": "博碩文化",
+      "en": "DrMaster Press"
+    },
+    "author": {
+      "zh": "黃裕淵",
+      "en": "Yu Yuan Huang"
+    },
+    "date": "2026-01-29",
+    "pages": 400,
+    "isbn": "9786264144032",
+    "feature": "emulator-book.webp",
+    "alt": {
+      "zh": "中文版書封與書背",
+      "en": "Front cover and spine of the Traditional Chinese edition"
+    },
+    "url": "https://www.tenlong.com.tw/products/9786264144032",
+    "action": {
+      "zh": "前往天瓏網路書店",
+      "en": "View at Tenlong"
+    },
+    "topics": [
+      "CHIP-8",
+      "C#",
+      "JavaScript"
+    ]
+  }
+]
