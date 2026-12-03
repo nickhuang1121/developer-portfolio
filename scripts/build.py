@@ -61,7 +61,7 @@ class Page:
         alt = self.value(p, "heroAlt" if key == "hero" and "heroAlt" in p else "alt")
         small = p.get("smallFeature") if key == "feature" else None
         responsive = f' srcset="{prefix}{public_image(small)} 720w, {prefix}{filename} 1100w" sizes="{("(min-width: 851px) 32vw, 100vw" if cls == "card-art" else "100vw")}"' if small else ""
-        mobile = f'<source media="(max-width: 650px)" srcset="{prefix}{public_image(p["mobileHero"])}">' if key == "hero" and p.get("mobileHero") else ""
+        mobile = f'<source media="(max-width: 650px)" srcset="{prefix}{public_image(p["mobileHero"])}">' if cls == "hero-art" and p.get("mobileHero") else ""
         loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
         return f'<picture class="{cls}">{mobile}<img src="{prefix}{filename}"{responsive} alt="{alt}" {loading} decoding="async"></picture>'
 
